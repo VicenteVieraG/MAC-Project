@@ -5,6 +5,7 @@
 #include <bayes.hpp>
 #include <search.hpp>
 #include <coloringView.hpp>
+#include <decisionTreeView.hpp>
 
 class AppLayout {
     public:
@@ -18,4 +19,5 @@ class AppLayout {
         Bayes bayes;
         Search search;
         coloring::ColoringView coloringView;
+        decision_tree::DecisionTreeView decisionTreeView;
 };

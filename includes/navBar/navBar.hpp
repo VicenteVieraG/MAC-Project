@@ -4,7 +4,8 @@ enum class Screen {
     Home,
     Bayes,
     Search,
-    Coloring
+    Coloring,
+    DecisionTree
 };
 
 class NavBar {

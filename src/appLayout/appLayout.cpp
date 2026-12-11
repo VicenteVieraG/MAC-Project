@@ -20,6 +20,7 @@ void AppLayout::draw(){
             case Screen::Bayes: this->bayes.draw(); break;
             case Screen::Search: this->search.draw(); break;
             case Screen::Coloring: this->coloringView.draw(); break;
+            case Screen::DecisionTree: this->decisionTreeView.draw(); break;
         }
     }
     ImGui::End();

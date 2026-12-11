@@ -5,5 +5,6 @@ target_link_libraries(appLayout
     PUBLIC bayes
     PUBLIC search
     PUBLIC coloring
+    PUBLIC decisionTree
     PRIVATE imgui
 )

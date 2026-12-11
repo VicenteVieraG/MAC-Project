@@ -6,6 +6,7 @@ if(BUILD_TESTS)
         add_executable(tests
             main.cpp
             coloring-tests/coloring-tests.cpp
+            decision-tree-tests/decision-tree-tests.cpp
             ${CMAKE_CURRENT_SOURCE_DIR}/bayes-tests/bayes-tests.cpp
             ${CMAKE_CURRENT_SOURCE_DIR}/search-tests/heap-tests.cpp
             ${CMAKE_CURRENT_SOURCE_DIR}/search-tests/dijkstra-tests.cpp
@@ -18,8 +19,11 @@ if(BUILD_TESTS)
         target_enable_clang_tidy(tests)
         target_enable_sanitizers(tests)
         target_include_directories(tests PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
-        target_link_libraries(tests PRIVATE search_core coloring_core)
-        target_compile_definitions(tests PRIVATE COLORING_DATA_DIR="${PROJECT_SOURCE_DIR}/data/coloring")
+        target_link_libraries(tests PRIVATE search_core coloring_core decision_tree_core)
+        target_compile_definitions(tests PRIVATE
+            COLORING_DATA_DIR="${PROJECT_SOURCE_DIR}/data/coloring"
+            DECISION_TREE_DATA_DIR="${PROJECT_SOURCE_DIR}/data/decision tree"
+        )
 
         if(BUILD_TESTS_WITH_MAIN)
             target_link_libraries(tests

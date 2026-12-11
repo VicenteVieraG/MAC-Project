@@ -25,3 +25,5 @@ target_link_libraries(rlimgui
     PUBLIC imgui
     PUBLIC raylib
 )
+
+add_subdirectory(csv EXCLUDE_FROM_ALL)

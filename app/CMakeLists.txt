@@ -24,6 +24,9 @@ add_custom_target(${CMAKE_PROJECT_NAME}_assets
         "${PROJECT_SOURCE_DIR}/data/coloring"
         "$<TARGET_FILE_DIR:${CMAKE_PROJECT_NAME}>/data/coloring"
     COMMAND ${CMAKE_COMMAND} -E copy_directory
+        "${PROJECT_SOURCE_DIR}/data/decision tree"
+        "$<TARGET_FILE_DIR:${CMAKE_PROJECT_NAME}>/data/decision tree"
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
         "${PROJECT_SOURCE_DIR}/assets"
         "$<TARGET_FILE_DIR:${CMAKE_PROJECT_NAME}>/assets"
     COMMAND ${CMAKE_COMMAND} -E make_directory
@@ -31,7 +34,7 @@ add_custom_target(${CMAKE_PROJECT_NAME}_assets
     COMMAND ${CMAKE_COMMAND} -E copy_if_different
         "${PROJECT_SOURCE_DIR}/data/dataset.csv"
         "$<TARGET_FILE_DIR:${CMAKE_PROJECT_NAME}>/data/dataset.csv"
-    COMMENT "Copying fonts, images and dataset beside the executable"
+    COMMENT "Copying fonts, images and datasets beside the executable"
     VERBATIM
 )
 add_dependencies(${CMAKE_PROJECT_NAME} ${CMAKE_PROJECT_NAME}_assets)
